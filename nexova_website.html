@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>NexOva Technologies</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f2f2f2;
+      color: #333;
+    }
+
+    /* Navigation Bar */
+    nav {
+      background-color: #003366;
+      padding: 10px 20px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-right: 20px;
+      font-size: 15px;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Header */
+    header {
+      background-color: #0055a5;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+    }
+    header h1 { margin: 0 0 8px; font-size: 30px; }
+    header p  { margin: 0; font-size: 15px; }
+
+    /* Main Layout with Sidebar */
+    .wrapper {
+      display: flex;
+      gap: 20px;
+      padding: 20px;
+    }
+    .main-content { flex: 3; }
+    .sidebar {
+      flex: 1;
+      background-color: #fff;
+      border: 1px solid #ccc;
+      padding: 15px;
+      height: fit-content;
+    }
+
+    /* Sections */
+    section {
+      background-color: #fff;
+      border: 1px solid #ccc;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    section h2 {
+      color: #003366;
+      margin-top: 0;
+      border-bottom: 2px solid #0055a5;
+      padding-bottom: 6px;
+    }
+
+    /* Table */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+    th {
+      background-color: #003366;
+      color: white;
+      padding: 10px;
+      text-align: left;
+    }
+    td {
+      padding: 8px 10px;
+      border: 1px solid #ccc;
+    }
+    tr:nth-child(even) { background-color: #f9f9f9; }
+
+    /* Form */
+    form label {
+      display: block;
+      margin-top: 12px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    form input[type="text"],
+    form input[type="email"],
+    form select,
+    form textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 4px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 14px;
+      box-sizing: border-box;
+    }
+    form textarea { height: 80px; resize: vertical; }
+    form button {
+      margin-top: 16px;
+      background-color: #0055a5;
+      color: white;
+      border: none;
+      padding: 10px 24px;
+      border-radius: 4px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+    form button:hover { background-color: #003366; }
+
+    /* Sidebar links */
+    .sidebar h3 {
+      color: #003366;
+      margin-top: 0;
+      border-bottom: 2px solid #0055a5;
+      padding-bottom: 5px;
+    }
+    .sidebar ul { padding-left: 16px; }
+    .sidebar ul li { margin-bottom: 8px; }
+    .sidebar ul li a { color: #0055a5; text-decoration: none; }
+    .sidebar ul li a:hover { text-decoration: underline; }
+
+    /* Footer */
+    footer {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<nav>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#team">Team</a>
+  <a href="#enquiry">Enquiry</a>
+</nav>
+
+<!-- ===== HEADER ===== -->
+<header>
+  <h1>NexOva Technologies</h1>
+  <p>Engineering Digital Solutions for East Africa — Founded 2026</p>
+</header>
+
+<!-- ===== MAIN LAYOUT ===== -->
+<div class="wrapper">
+
+  <!-- LEFT: Main Content -->
+  <div class="main-content">
+
+    <!-- ABOUT SECTION (with unordered list) -->
+    <section id="about">
+      <h2>About Us</h2>
+      <p>NexOva Technologies is a software company based in Nairobi, Kenya. We provide technology solutions to businesses across East Africa.</p>
+
+      <p><strong>What makes us different:</strong></p>
+      <ul>
+        <li>Over 200 projects delivered since founding</li>
+        <li>Offices in Nairobi, Lagos and Kigali</li>
+        <li>50+ engineers, designers and data scientists</li>
+        <li>Partners with Microsoft, AWS and Google Cloud</li>
+        <li>ISO 27001 certified for information security</li>
+      </ul>
+
+      <p>
+        <strong>Location:</strong> Upper Hill, Nairobi &nbsp;|&nbsp;
+        <a href="https://www.openstreetmap.org/?mlat=-1.28&mlon=36.82" target="_blank">View on Map</a>
+      </p>
+    </section>
+
+    <!-- SERVICES SECTION (with ordered list) -->
+    <section id="services">
+      <h2>Our Services</h2>
+      <p>We offer the following core services:</p>
+      <ol>
+        <li>Custom Software Development</li>
+        <li>Cloud Infrastructure (AWS, Azure, GCP)</li>
+        <li>Artificial Intelligence &amp; Machine Learning</li>
+        <li>Cybersecurity Consulting</li>
+        <li>Data &amp; Analytics</li>
+        <li>Digital Strategy &amp; Consulting</li>
+      </ol>
+    </section>
+
+    <!-- TEAM TABLE -->
+    <section id="team">
+      <h2>Leadership Team</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Role</th>
+            <th>Department</th>
+            <th>Location</th>
+            <th>Year Joined</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Victor Kimutai</td>
+            <td>Chief Executive Officer</td>
+            <td>Executive</td>
+            <td>Nairobi</td>
+            <td>2026</td>
+          </tr>
+          <tr>
+            <td>Cosmax Mwaeri</td>
+            <td>Chief Technology Officer</td>
+            <td>Engineering</td>
+            <td>Nairobi</td>
+            <td>2026</td>
+          </tr>
+          <tr>
+            <td>Alloy Kimakendi</td>
+            <td>VP Engineering</td>
+            <td>Engineering</td>
+            <td>Nairobi</td>
+            <td>2026</td>
+          </tr>
+          <tr>
+            <td>Victor Kipkorir</td>
+            <td>Head of Data Science</td>
+            <td>AI &amp; Analytics</td>
+            <td>Remote</td>
+            <td>2026</td>
+          </tr>
+          <tr>
+            <td>Marion Jepkosgei</td>
+            <td>Lead Security Engineer</td>
+            <td>Cybersecurity</td>
+            <td>Nairobi</td>
+            <td>2026</td>
+          </tr>
+          <tr>
+            <td>Mary Nyambura</td>
+            <td>Head of Product Design</td>
+            <td>Design</td>
+            <td>Kigali</td>
+            <td>2026</td>
+          </tr>
+          <tr>
+            <td>Mary Wamboi</td>
+            <td>Regional Director, West</td>
+            <td>Operations</td>
+            <td>Lagos</td>
+            <td>2026</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ENQUIRY FORM (with fieldsets, radio buttons, checkboxes) -->
+    <section id="enquiry">
+      <h2>Enquiry Form</h2>
+      <form>
+
+        <!-- Fieldset 1: Personal Details -->
+        <fieldset>
+          <legend>Personal Details</legend>
+
+          <label for="fname">First Name:</label>
+          <input type="text" id="fname" name="fname" placeholder="Enter your first name" />
+
+          <label for="lname">Last Name:</label>
+          <input type="text" id="lname" name="lname" placeholder="Enter your last name" />
+
+          <label for="email">Email Address:</label>
+          <input type="email" id="email" name="email" placeholder="Enter your email" />
+        </fieldset>
+
+        <br />
+
+        <!-- Fieldset 2: Service Selection -->
+        <fieldset>
+          <legend>Service Interested In</legend>
+
+          <label for="service">Select a Service:</label>
+          <select id="service" name="service">
+            <option value="">-- Choose --</option>
+            <option value="software">Custom Software Development</option>
+            <option value="cloud">Cloud Infrastructure</option>
+            <option value="ai">AI &amp; Machine Learning</option>
+            <option value="security">Cybersecurity</option>
+            <option value="data">Data &amp; Analytics</option>
+          </select>
+
+          <label>Preferred Budget:</label>
+          <input type="radio" name="budget" value="under50k" /> Under $50,000 &nbsp;
+          <input type="radio" name="budget" value="50-200k" /> $50K – $200K &nbsp;
+          <input type="radio" name="budget" value="above200k" /> Above $200K
+        </fieldset>
+
+        <br />
+
+        <!-- Fieldset 3: Preferences -->
+        <fieldset>
+          <legend>Preferences</legend>
+
+          <label>How did you hear about us?</label>
+          <input type="checkbox" name="source" value="google" /> Google &nbsp;
+          <input type="checkbox" name="source" value="referral" /> Referral &nbsp;
+          <input type="checkbox" name="source" value="linkedin" /> LinkedIn &nbsp;
+          <input type="checkbox" name="source" value="event" /> Event
+
+          <label for="message">Your Message:</label>
+          <textarea id="message" name="message" placeholder="Write your message here..."></textarea>
+        </fieldset>
+
+        <button type="submit">Submit Enquiry</button>
+
+      </form>
+    </section>
+
+  </div><!-- end main-content -->
+
+  <!-- RIGHT: Sidebar -->
+  <div class="sidebar">
+    <h3>Quick Links</h3>
+    <ul>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#services">Our Services</a></li>
+      <li><a href="#team">Leadership Team</a></li>
+      <li><a href="#enquiry">Enquiry Form</a></li>
+      <li><a href="https://github.com" target="_blank">GitHub</a></li>
+      <li><a href="https://linkedin.com" target="_blank">LinkedIn</a></li>
+    </ul>
+
+    <br />
+
+    <h3>Company Info</h3>
+    <ul style="list-style: none; padding: 0;">
+      <li><strong>Founded:</strong> 2026</li>
+      <li><strong>HQ:</strong> Nairobi, Kenya</li>
+      <li><strong>Employees:</strong> 50+</li>
+      <li><strong>Projects:</strong> 200+</li>
+      <li><strong>Countries:</strong> 8</li>
+    </ul>
+  </div>
+
+</div><!-- end wrapper -->
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <p>&copy; 2026 NexOva Technologies Ltd. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
